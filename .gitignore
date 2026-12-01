@@ -6,6 +6,7 @@
 dependencies.lock
 .vscode/
 .devcontainer/
+.clangd
 
 # Directory metadata
 .directory
